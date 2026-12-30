@@ -75,7 +75,6 @@ Aplauso | tau1=<muestras> tau2=<muestras> muestras | azimut=<grados> deg
 ## Resultados
 
 - Cobertura de 360° con tres micrófonos.
-- Error de hasta 7,8° en las cuatro direcciones de referencia medidas (0°, 90°, 180° y 270°), antes de la corrección por interpolación que describe el manual de ingeniería.
 - Consumo medido: 838 mW.
 
 ## Problemas resueltos
