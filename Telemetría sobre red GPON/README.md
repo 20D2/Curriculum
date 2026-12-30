@@ -95,7 +95,7 @@ Grafana tiene un tablero por sitio y otro que los compara, además de diez regla
 | [`Plataforma de procesamiento/`](Plataforma%20de%20procesamiento) | Docker Compose, Mosquitto y procesamiento en Node-RED |
 | [`Red GPON/`](Red%20GPON) | Configuración de la OLT |
 | [`Red Mikrotik/`](Red%20Mikrotik) | Configuración de los tres routers |
-| [`docs/`](docs) | [Informe completo](docs/PFI-Facundo-Ramos.pdf) y [Presentación en Power Point](docs/Defensa%20PFI%20–%20Telemetría%20GPON.pdf) |
+| [`docs/`](docs) | Informe completo y Presentación en Power Point |
 
 Las credenciales y los parámetros ajenos al proyecto se omitieron de los archivos.
 
